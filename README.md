@@ -1,4 +1,6 @@
-# Platform Lelang Online Barang Seni & Budaya Bali
+# Arta Kuna
+
+## Platform Lelang Online Barang Koleksi, Seni & Budaya Bali
 
 Sistem aplikasi web **Single Page Application (SPA)** berbasis **Laravel 13** (Backend API, Websocket Reverb, Background Queue) dan **Vue 3** (Frontend SPA, Pinia Store, Laravel Echo) — khusus untuk lelang online produk kebudayaan, kerajinan tangan, barang antik, dan karya seni di Bali.
 
